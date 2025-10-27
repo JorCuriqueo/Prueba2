@@ -22,3 +22,6 @@ build/
 # Ignore Streamlit cache/config 
 .streamlit/
 
+.env
+
+.env
